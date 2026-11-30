@@ -62,7 +62,7 @@ Third-party materials, including the Roboflow dataset and other externally hoste
 
 If you use this repository or build upon the implementation, please cite the associated research paper:
 
-> Oladepo, C.O., Abeeb, A.B., and Habeebullahi, O.A. (2026). Edge AI and IoT Enabled Livestock Intrusion Detection and Automated Farm Protection Using YOLOv8s and MQTT-Enabled Event Notification. Discover Computer Vision (Under Review).
+> Oladepo, C. O., Abeeb, A. B., & Akinleye, H. O. (2026). Edge AI and IoT-enabled livestock intrusion detection and automated farm protection using YOLOv8s and MQTT-enabled event notification. Discover Computer Vision, 1(5). https://doi.org/10.1007/s44584-026-00007-8.
 
 ## Acknowledgement
 
